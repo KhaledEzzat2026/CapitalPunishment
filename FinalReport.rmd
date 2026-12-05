@@ -93,12 +93,17 @@ Of total count of people we can see that white people have a higher percentage i
 
 <!--State hypothesis clearly.  Make sure your discussion of the inferential test covers all the aspects that the test output produces, such as test statistic, p-value etc.  Make a decision about the null hypothesis, explain the assumptions on which the selected test/procedure was based, and why the chosen procedure satisfys the assumptions and is appropriate to answer the research question!-->
 
-`
+
+```{r}
+fisherXY(mydata$race,mydata$cappun)
+
+```
 
 
-## More data version
-
+The fisherXY test shows that all races have a difference in favoring/not favoring capital punishment, as each one has a p-value < 0.05. they also each have different odd ratios. This means for all of the tests that the fisher test did we can reject the null hypothesis for all of them showing that race does depend on whether they favor the capitol punishment. The assumptions this test was made on was that a race's opinion will never change, the count of the study was representative of the entire nation's opinion on capitol punishment. This is appropriate for the research question because there are multiple races and not just two so it tests all of the races in favoring the capitol punishment to see if maybe there's an exception in a group.
 
 # Discussion and Conclusion
 
 <!--Discussion and conclusion here.  If you found a relationship be sure to consider whether the relationship occurs because one of the variavbles causes the other, or whether they perhasps are related for some other reason.  Watch the chapter 6 videos from the GeorgeTown videos collection.!-->
+
+
