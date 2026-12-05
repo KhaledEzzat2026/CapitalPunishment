@@ -106,4 +106,5 @@ The fisherXY test shows that all races have a difference in favoring/not favorin
 
 <!--Discussion and conclusion here.  If you found a relationship be sure to consider whether the relationship occurs because one of the variavbles causes the other, or whether they perhasps are related for some other reason.  Watch the chapter 6 videos from the GeorgeTown videos collection.!-->
 
+The goal of this study was to see if race can be used to determine in a person's favor of capitol punishment or not. based on the data we can see that there is a higher majority of white people who favor the capitol punishment while the other groups hover around 50%. In the fisherXY test we can all the tests have p-value <0.05 which means we can reject the null hypothesis and say that race does depend on whether they favor the capitol punishment or not. However this doesn't mean that this is the only factor as there could be other factors like the person's political ideology, geographical location, family upbringing, etc.
 
