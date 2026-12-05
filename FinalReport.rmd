@@ -74,6 +74,8 @@ basicCC + geom_bar(stat="identity", position = "dodge")
 
 
 
+Seeing the count graph we can see that there a lot of white people who favor capitol punishment compared to the other groups, however I can see that the other groups have a smaller count which could affect how the bar graph looks like. so I also used a percentage plot as well to see the how many people in that group support capitol punishment. I can see that white people have a higher percentage in favor of capitol punishment, black people have a barely lower percentage, and the other races have a higher percentage favor in capitol punishment. I can sort of see that this could signify that the null hypothesis will be rejected, but until we do inferential test to confirm that.
+
 
 ## Now with The Most data (fewer variables gives more data points)
 
