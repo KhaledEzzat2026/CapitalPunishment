@@ -27,8 +27,18 @@ mydata <- na.omit(mydata)
 
 <!--In this section you explain what you are trying to show.  Where did the data come from?  What is the research or other question you are trying to answer?.  If you skimp in this section expect to be marked down in your grade. Paint a picture of the project a couple of paragraphs is expected!-->
 
-Is attitude toward capitol punishment (cappun) independent of race (race)?
+Research question : Is attitude toward capitol punishment (cappun) independent of race (race)?
 If not, then whose view differs from whom??
+
+$H_0$ : Attitude toward capitol punishment is not dependent on race.
+
+$H_A$ : Attitude toward capitol punishment is dependent on race.
+
+The data is from the GSS (General Social Survey) and it's from the year 2016.
+
+Capitol punishment and race are both categorical variables.
+
+
 
 # Methods
 
